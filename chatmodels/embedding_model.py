@@ -1,20 +1,3 @@
-# from openai import OpenAI
-# 
-# client = OpenAI(
-#   api_key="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",
-#   base_url="https://integrate.api.nvidia.com/v1"
-# )
-# 
-# response = client.embeddings.create(
-#     input=["What is the capital of France?"],
-#     model="nvidia/nv-embedqa-mistral-7b-v2",
-#     encoding_format="float",
-#     extra_body={"input_type": "query", "truncate": "NONE"}
-# )
-# 
-# print(response.data[0].embedding)
-
-
 from langchain_nvidia_ai_endpoints import NVIDIAEmbeddings
 
 from dotenv import load_dotenv
